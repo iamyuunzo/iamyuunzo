@@ -2,9 +2,12 @@
 ##### *Starting with analog circuits⚙️, I'm now building with code in the digital world.💻✨*
 
 <br>
-<br>
 
-[![My Skills](https://skillicons.dev/icons?i=cs,ts,js,react,mysql,java,python&theme=dark&perline=7)](https://skillicons.dev)
+### 🛠 Tech Stack
+[![My Skills](https://skillicons.dev/icons?i=java,spring,vue,ts,js,cs,dotnet,react,mysql&theme=dark)](https://skillicons.dev)
+
+### ⚙️ Tools
+[![My Skills](https://skillicons.dev/icons?i=git,github,gitlab,maven,vscode,visualstudio,eclipse&theme=dark)](https://skillicons.dev)
 
 <br>
 
